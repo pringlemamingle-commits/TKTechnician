@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appliance Repair Services</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="container nav-container">
+      <h1 class="logo">Appliance Repair</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <h2>Fast & Reliable Appliance Repair</h2>
+      <p>We fix fridges, washers, dryers, ovens, and more!</p>
+      <a href="#booking" class="btn">Book an Appointment</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="container section">
+    <h2>About Us</h2>
+    <p>We’re dedicated to providing professional appliance repair services. With years of experience, we ensure your appliances are running smoothly again.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="container section">
+    <h2>Our Services</h2>
+    <ul class="services-list">
+      <li>Refrigerator Repair</li>
+      <li>Washer & Dryer Repair</li>
+      <li>Oven & Stove Repair</li>
+      <li>Dishwasher Repair</li>
+      <li>Microwave Repair</li>
+    </ul>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="container section">
+    <h2>Book a Repair</h2>
+    <form action="https://formspree.io/f/xblaalad" method="POST" enctype="multipart/form-data">
+      <label>
+        Name:
+        <input type="text" name="name" required>
+      </label>
+      <label>
+        Email:
+        <input type="email" name="email" required>
+      </label>
+      <label>
+        Phone:
+        <input type="tel" name="phone" required>
+      </label>
+      <label>
+        Message:
+        <textarea name="message" required></textarea>
+      </label>
+      <label>
+        Attach an Image:
+        <input type="file" name="attachment">
+      </label>
+      <!-- Redirect to thankyou.html after submit -->
+      <input type="hidden" name="_redirect" value="thankyou.html">
+      <button type="submit" class="btn">Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="container section">
+    <h2>Customer Reviews</h2>
+    <p>Our Google Reviews will appear here once your profile is verified!</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container section">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:tktechnician7887@gmail.com">tktechnician7887@gmail.com</a></p>
+    <p>Phone: (XXX) XXX-XXXX</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Appliance Repair Services. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
